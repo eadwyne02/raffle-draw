@@ -1,0 +1,15 @@
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button{
+    -webkit-appearance: none;
+    margin: o;
+}
+
+.no-spinner{
+    border-radius: 40px;
+    height: 40px;
+    width: 262px;
+    padding-left: 10px;
+}
+.no-spinner:focus{
+    outline: none;
+}

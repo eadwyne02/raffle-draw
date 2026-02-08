@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raffle Draw</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.cdnfonts.com/css/aeonika" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap"rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                fontFamily: {
+                    clash: ['"Clash Display"', 'sans-serif'],
+                    orbitron: ['Orbitron', 'sans-serif'],
+                    aeonik: ['Aeonik', 'sans-serif'],
+                }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="relative">
+    <div class="bg-[#fff] py-6 px-36 ">
+        <div class="flex justify-center items-center gap-2 mb-3" id="flex-header">
+        <img class="w-[65px] h-[70px]" src="imgs/UBC logo copy.png1 2.png" alt="ubc logo">
+        <div class="font-aeonik text-[1.5rem] font-medium leading-[1.08] tracking-normal text-[#000000]">University Baptist Church</div>
+    </div>
+    <button class="hidden items-center border-[1px] border-[#240224] rounded-full py-1 pl-3 pr-6 gap-3 mb-3 mt-[30px]" id="hidden-header">
+        <img src="imgs/arrow-back.png" class="h-[30px] w-[14px]" alt="arrow back">
+        <div class="font-clash font-medium text-[1.4rem] leading-[1.08] text-[#240224]">Back to Home</div>
+    </button>
+    <div class="bg-[#240224]  relative flex justify-center flex-col  rounded-[32px] overflow-hidden h-[500px]">
+        <div class="hidden justify-center items-center flex-col" id="hidden-body">
+            <div class=" w-[620px]  absolute top-0">
+                <img src="imgs/element 3.png" class="" alt="">
+            </div>
+            <div class=" font-clash text-[20rem] leading-[1.08] mt-[10] font-[1000] text-[#fff]">24</div>
+            <div class="flex justify-center items-center gap-12">
+                <button class="flex items-center justify-center gap-[12px] bg-[#800080] font-clash font-medium text-[36px] text-[#FFFFFF] rounded-[20px] w-[200px] h-[60px]">
+                    Draw
+                    <img src="imgs/dice.png" class="w-9 h-9" alt="">
+                </button>
+                <button class="flex items-center justify-center gap-[12px] bg-[#fff] font-clash font-medium text-[36px] text-[#800080] rounded-[20px] w-[200px] h-[60px]">
+                    Reset
+                    <img src="imgs/reset.png" class="w-9 h-9" alt="">
+                </button>
+            </div>
+        </div>
+        <div id="flex-body">
+            <div class=" mt-8">
+            <div class="font-orbitron text-[6rem] text-[#FFFFFF] font-bold grid text-center ">
+                <span class="leading-[1.08]">RAFFLE</span>
+                <span class="leading-[1.08] relative">DRAW
+                    <img src="imgs/ticket.png" alt="" class="absolute top-[40%] left-[41.7%] -translate-y-1/2 w-[64px] h-[42px]">
+                </span>
+                
+
+            </div>
+        </div>
+
+        <div class="flex justify-center flex-col items-center gap-[27px] mt-8">
+            <div class="flex items-center gap-[22px]">
+                <div class="font-clash text-[#FFFFFF] font-normal text-[1.6rem] leading-[1.08]">Start Number</div>
+                <input type="number" class="no-spinner z-10">
+            </div>
+            <div class="flex items-center gap-[30px]">
+                <div class="font-clash text-[#FFFFFF] font-normal text-[1.6rem] leading-[1.08]">End Number</div>
+                <input type="number" class="no-spinner z-10">
+            </div>
+        </div>
+        <div class="flex justify-center my-10 z-10 ">
+            <button class="flex justify-center items-center  border-[5px] font-orbitron text-[1.6rem] text-[#fff] leading-[1.08] w-[250px] h-[50px] rounded-full " id="draw">Click to Draw</button>
+        </div>
+        
+        <div id="flex-element">
+        <img src="imgs/element1.png" alt="element" class="h-[300px] w-[300px] absolute bottom-0  left-0" >
+        <img src="imgs/trophy1.png" alt="trophy" class="h-[200px] w-[200px] absolute bottom-0 left-0">
+        <img src="imgs/element2.png" alt="element" class="h-[300px] w-[300px] absolute bottom-0 right-0">
+        <img src="imgs/trophy2.png" alt="trophy" class="h-[200px] w-[200px] absolute bottom-0 right-0">
+        </div>
+        </div>
+                
+    <div class="" id="flex-footer">
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.05)_24.86%,_rgba(36,2,36,0.02)_95.45%)] flex w-full whitespace-nowrap overflow-hidden justify-center top-[-35%]  items-end">JOIN AND WIN</h3>
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.05)_24.86%,_rgba(36,2,36,0.05)_95.45%)] flex w-full whitespace-nowrap overflow-hidden justify-center top-[16%]">JOIN AND WIN</h3>
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.03)_24.86%,_rgba(36,2,36,0.05)_95.45%)] flex w-full whitespace-nowrap overflow-hidden justify-center top-[71%]  ">JOIN AND WIN</h3>    
+    </div>
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.04)_24.86%,_rgba(36,2,36,0.03)_95.45%)] hidden w-full whitespace-nowrap overflow-hidden justify-center leading-[1.08] " id="hidden-footer">CONGRATULATIONS</h3> 
+    </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
