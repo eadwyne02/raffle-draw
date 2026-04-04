@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raffle Draw</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.cdnfonts.com/css/aeonika" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap"rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                fontFamily: {
+                    clash: ['"Clash Display"', 'sans-serif'],
+                    orbitron: ['Orbitron', 'sans-serif'],
+                    aeonik: ['Aeonik', 'sans-serif'],
+                }
+                }
+            }
+        }
+    </script>
+</head>
+<body >
+    <div class=" wrap-div">
+        <div class="flex" id="flex-header">
+        <img src="imgs/UBC logo copy.png1 2.png" alt="ubc logo">
+        <div>University Baptist Church</div>
+    </div>
+    <div id="hidden-header">
+        <button id="back-btn">
+            <img src="imgs/arrow-back.png" alt="arrow back">
+            <div>Back to Home</div>
+        </button>
+    </div>
+    <div class=" background">
+        <div id="hidden-body">
+            <div class=" w-[620px]  absolute top-0">
+                <img src="imgs/element 3.png" class="" alt="">
+            </div>
+            <!-- Drawn Number -->
+            <div class=" font-clash text-[20rem] leading-[1.08] mt-[10] font-[1000] text-[#fff]" id="roll-num" >0</div>
+            <div class="flex justify-center items-center gap-12">
+                <button class="flex items-center justify-center gap-[12px] bg-[#800080] font-clash font-medium text-[36px] text-[#FFFFFF] rounded-[20px] w-[200px] h-[60px]" id="drawBtn">
+                    Draw
+                    <img src="imgs/dice.png" class="w-9 h-9" alt="">
+                </button>
+                <button id="resetBtn" class="flex items-center justify-center gap-[12px] bg-[#fff] font-clash font-medium text-[36px] text-[#800080] rounded-[20px] w-[200px] h-[60px]">
+                    Reset
+                    <img src="imgs/reset.png" class="w-9 h-9" alt="">
+                </button>
+            </div>
+        </div>
+        <div id="flex-body">
+            <div class="sub-div">
+            <div class="font-orbitron text-[6rem] text-[#FFFFFF] font-bold grid text-center ">
+                <span class="leading-[1.08]">RAFFLE</span>
+                <span class="leading-[1.08] flex justify-center"> D
+                    <span class="relative flex flex-row">R<img src="imgs/ticket.png" alt="" class=" absolute top-[40%] left-[10%]  -translate-y-1/2 w-[64px] h-[42px]"> </span>AW
+                </span>
+                
+
+            </div>
+        </div>
+
+        <div class="flex justify-center flex-col items-center gap-[27px] mt-8">
+            <div class="flex items-center gap-[22px]">
+                <div class="font-clash text-[#FFFFFF] font-normal text-[1.6rem] leading-[1.08]">Start Number</div>
+                <input type="number" class="no-spinner z-10" id="start-num">
+            </div>
+            <div class="flex items-center gap-[30px]">
+                <div class="font-clash text-[#FFFFFF] font-normal text-[1.6rem] leading-[1.08]">End Number</div>
+                <input type="number" class="no-spinner z-10" id="end-num">
+            </div>
+            <!-- <div id="error-message" class="text-red-500 text-center mt-4 hidden">Please enter a valid number range</div> -->
+        </div>
+        <div class="flex justify-center my-10 z-10 ">
+            <button class="flex justify-center items-center  border-[5px] font-orbitron text-[1.6rem] text-[#fff] leading-[1.08] w-[250px] h-[50px] rounded-full z-10" id="draw">Click to Draw</button>
+        </div>
+        
+        <div id="flex-element">
+        <img src="imgs/element1.png" alt="element" class="h-[300px] w-[300px] absolute bottom-0  left-0" >
+        <img src="imgs/trophy1.png" alt="trophy" class="h-[200px] w-[200px] absolute bottom-0 left-0">
+        <img src="imgs/element2.png" alt="element" class="h-[300px] w-[300px] absolute bottom-0 right-0">
+        <img src="imgs/trophy2.png" alt="trophy" class="h-[200px] w-[200px] absolute bottom-0 right-0">
+        </div>
+        </div>
+                
+    <div class="" id="flex-footer">
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.05)_24.86%,_rgba(36,2,36,0.02)_95.45%)] flex w-full whitespace-nowrap overflow-hidden justify-center top-[-35%]  items-end">JOIN AND WIN</h3>
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.05)_24.86%,_rgba(36,2,36,0.05)_95.45%)] flex w-full whitespace-nowrap overflow-hidden justify-center top-[16%]">JOIN AND WIN</h3>
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.03)_24.86%,_rgba(36,2,36,0.05)_95.45%)] flex w-full whitespace-nowrap overflow-hidden justify-center top-[71%]  ">JOIN AND WIN</h3>    
+    </div>
+        <h3 class="absolute text-[230px] font-bold text-transparent pointer-events-none select-none bg-clip-text bg-[linear-gradient(174.06deg,_rgba(255,255,255,0.04)_24.86%,_rgba(36,2,36,0.03)_95.45%)] hidden w-full whitespace-nowrap overflow-hidden justify-center leading-[1.08] " id="hidden-footer">CONGRATULATIONS</h3> 
+    </div>
+    </div>
+
+    <!-- Reset modal -->
+     <div id="resetModal" class="fixed inset-0 bg-black/60 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-2x1 w-[420px] p-6 text-center scale-90 transition-all duration-300" id="resetModalBox">
+            <h2 class="font-clash text-[28px] text-[#240224] mb-3">
+                Reset Raffle?
+            </h2>    
+            <p class="text-gray-600 mb-6">This will reset draw. <br>
+                Are you sure you want to continue?
+            </p>
+            <div class="flex justify-center gap-6">
+                <button id="cancelReset" class="px-6 py-2 rounded-x1 border text-[#240224]">Cancel</button>
+                <button id="confirmReset" class="px-6 py-2 rounded-x1 bg-[#800080] text-white">Yes, Reset</button>
+            </div>
+        </div>
+     </div>
+
+     <div id="backModal" class="fixed inset-0 bg-black/60 flex items-center justify-center z-50 hidden">
+  <div class="bg-white rounded-2xl w-[420px] p-6 text-center scale-90 transition-all duration-300" id="backModalBox">
+    <h2 class="font-clash text-[28px] text-[#240224] mb-3">Return Home?</h2>
+    <p class="text-gray-600 mb-6">Are you sure you want to return to home? Unsaved numbers will be lost.</p>
+    <div class="flex justify-center gap-6">
+      <button id="cancelBack" class="px-6 py-2 rounded-x1 border text-[#240224]">Cancel</button>
+      <button id="confirmBack" class="px-6 py-2 rounded-x1 bg-[#800080] text-white">Yes, Go Home</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

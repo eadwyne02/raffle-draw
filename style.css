@@ -1,0 +1,111 @@
+body{
+    position: relative;
+}
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button{
+    -webkit-appearance: none;
+    margin: o;
+}
+.wrap-div{
+    background: #fff;
+    padding: 24px 144px 24px 144px;
+}
+#flex-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+#flex-header img{
+    width: 65px;
+    height: 70px;
+}
+#flex-header div{
+    font-family: Aeonik sans-serif;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: #000;
+}
+#hidden-header{
+    display: none;
+    align-items: center;
+    margin-bottom: 12px;
+    margin-top: 30px;
+}
+#hidden-header button{
+    display: flex;
+    align-items: center;
+    border: 1px auto #240224;
+    border-radius: 40px;
+    padding: 4px 12px 4px 24px;
+    gap: 12px;
+}
+#hidden-header button img{
+    height: 30px;
+    width: 14px;
+}
+#hidden-header button div{
+    font-family: Clash Display, sans-serif;
+    font-size: 1.4rem;
+    color: #240224;
+}
+.background{
+    background-color: #240224;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 32px;
+    overflow: hidden;
+    height: 500px;
+}
+#hidden-body{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.sub-div{
+    margin-top: 24px;
+}
+.sub-div div{
+    font-family: Orbitron, sans-serif;
+    
+}
+.no-spinner{
+    border-radius: 40px;
+    height: 40px;
+    width: 262px;
+    padding-left: 10px;
+}
+.no-spinner:focus{
+    outline: none;
+}
+
+
+.modal-show {
+    display: flex !important;
+}
+
+.modal-box-show {
+    transform: scale(1);
+    opacity: 1;
+}
+
+#drawn-list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+#drawn-list li {
+    padding: 4px 8px !important;
+    border-bottom: 1px solid #ddd !important;
+    font-size: 14px !important;
+    text-align: center !important;
+}
+
+#drawn-list li:last-child {
+    border-bottom: none !important;
+}
